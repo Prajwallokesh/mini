@@ -1,0 +1,63 @@
+.health-ai-page {
+  width: 100%;
+  padding: 0;
+  background-color: var(--bg-secondary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.health-ai-page__inner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  height: 100%;
+}
+
+.health-ai-page__inner > * {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 960px) {
+  .health-ai-page {
+    padding: 0;
+    height: 100vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .health-ai-page {
+    padding: 0;
+    height: 100vh;
+  }
+
+  .health-ai-page__inner {
+    width: 100%;
+    height: 100%;
+  }
+
+  .health-ai-page__inner > * {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .health-ai-page {
+    padding: 0;
+    height: 100vh;
+  }
+
+  .health-ai-page__inner {
+    width: 100%;
+    height: 100%;
+  }
+
+  .health-ai-page__inner > * {
+    width: 100%;
+    height: 100%;
+  }
+}

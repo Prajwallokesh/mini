@@ -1,0 +1,160 @@
+.sos-button {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%);
+  border: 4px solid white;
+  box-shadow: 0 8px 20px rgba(255, 65, 108, 0.4);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  z-index: 999;
+  transition: all 0.3s ease;
+  animation: sosFloat 3s ease-in-out infinite;
+}
+
+.sos-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 30px rgba(255, 65, 108, 0.6);
+}
+
+.sos-button:active {
+  transform: scale(0.95);
+}
+
+.sos-active {
+  animation: sosPulse 0.5s ease-in-out infinite;
+}
+
+.sos-icon {
+  font-size: 1.75rem;
+}
+
+.sos-text {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: white;
+  letter-spacing: 1px;
+}
+
+@keyframes sosFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes sosPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 8px 20px rgba(255, 65, 108, 0.4);
+  }
+  50% {
+    transform: scale(1.15);
+    box-shadow: 0 12px 40px rgba(255, 65, 108, 0.8);
+  }
+}
+
+.sos-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease;
+}
+
+.sos-modal {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  max-width: 450px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: scaleIn 0.3s ease;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.sos-modal-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  animation: sosPulse 1s ease-in-out infinite;
+}
+
+.sos-modal-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--danger-color);
+  margin-bottom: 1rem;
+}
+
+.sos-modal-message {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.sos-modal-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.sos-modal-actions .btn {
+  flex: 1;
+  max-width: 150px;
+}
+
+@media (max-width: 768px) {
+  .sos-button {
+    width: 60px;
+    height: 60px;
+    bottom: 1.5rem;
+    right: 1.5rem;
+  }
+
+  .sos-icon {
+    font-size: 1.5rem;
+  }
+
+  .sos-text {
+    font-size: 0.65rem;
+  }
+
+  .sos-modal {
+    padding: 2rem;
+  }
+
+  .sos-modal-actions {
+    flex-direction: column;
+  }
+
+  .sos-modal-actions .btn {
+    max-width: 100%;
+  }
+}
